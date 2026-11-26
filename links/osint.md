@@ -16,6 +16,10 @@ Bellingcat ShadowFinder - https://github.com/bellingcat/ShadowFinder - use shado
 GeoSpy - https://geospy.ai/ - ($$$)<br />
 Overpass Turbo - https://overpass-turbo.eu/ - can write scripts against Open Street Map data<br />
 
+## People Search
+
+Treg.io People Search - https://treg.to/people-search<br />
+
 ## Reverse Image Search
 
 EagleEye - https://github.com/ThoughtfulDev/EagleEye - "You have at least one image of the person you are looking for and a clue about their name. You enter this data into EagleEye and it tries to find Instagram, Youtube, Facebook, and Twitter Profiles of this person."<br />
